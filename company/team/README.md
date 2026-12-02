@@ -20,7 +20,7 @@ Each member has a page with these fields.
 
 ## Members
 
-- [Anna | Owner (to confirm)](anna.md)
+- [Anna | Founder](anna.md)
 - [Sergey Royz | Head of IT](sergey-royz.md)
 - [Darya Frolova | Project manager](darya-frolova.md)
 - [Mariya Abramyan | Product manager](mariya-abramyan.md)

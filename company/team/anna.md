@@ -2,7 +2,7 @@
 
 - **Name:** Anna
 - **Called:** Аня
-- **Role:** Owner (to confirm)
+- **Role:** Founder, CEO
 - **Type:** Core
 - **Status:** Active
 - **Work email:**
