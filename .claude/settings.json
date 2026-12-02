@@ -8,5 +8,19 @@
       "Bash(printenv:*)",
       "Bash(cat .env.local)"
     ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/daily-sync.sh",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
   }
 }
