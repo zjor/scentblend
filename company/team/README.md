@@ -2,6 +2,8 @@
 
 Source: the team list in Google Drive [`Tým/Новый документ`](https://docs.google.com/document/d/1x-wJ-vTyA2QE7jTCwfl16yzU8BpkQgnKh073OiSajPg/edit) (last edited 2026-07-07), read on 2026-11-24. Signed agreements are in Drive [`Tým/Smlouvy`](https://drive.google.com/drive/folders/1FKfavvRDp-IuTZ6m0Asyd9QMm1EHIeP6) and [`Tým/NDA`](https://drive.google.com/drive/folders/1PIUMkf-sV5FqYrCufrKDBYuuSNbL3nii).
 
+Access to company systems: [access.md](access.md).
+
 ## Fields
 
 | Field | Meaning |

@@ -12,7 +12,7 @@ Pipedrive is the company CRM ([October 30 meeting analysis](../company/meetings/
 | Access owner | To confirm |
 | How to request access | To confirm |
 
-Credentials belong in the company's credential manager.
+Who has access: [company/team/access.md](../company/team/access.md). Credentials belong in the company's credential manager.
 
 ## Data model
 
