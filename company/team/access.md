@@ -15,8 +15,8 @@ No passwords or tokens here. Credentials belong in the company's credential mana
 | Mail: `@scent-blend.com` mailboxes | Yes | To confirm | To confirm | Personal mailboxes in the domain, plus shared ones such as `cooperation@` | |
 | Telegram team chats | Yes | To confirm | Ask a chat admin | | |
 | Fakturoid | Yes | To confirm | To confirm | Find out how access was granted. The password probably needs rotation | |
-| E-shop and Stripe | Yes | Аня | Ask Аня | Check with Аня if she shares access with anyone | |
-| Raiffeisenbank | Yes | Аня | No access for others | Only Аня can log in | 2026-12-02 |
+| E-shop and Stripe | Yes | [Anna](anna.md) | Ask Аня | Check with Аня if she shares access with anyone | |
+| Raiffeisenbank | Yes | [Anna](anna.md) | No access for others | Only Аня can log in | 2026-12-02 |
 
 ## Matrix
 
@@ -24,18 +24,18 @@ Levels: `admin`, `edit`, `read`, `—` (no access), `?` (not checked yet).
 
 | Person | GitHub | YouTrack | Drive | Pipedrive | Mail | Telegram | Fakturoid | E-shop, Stripe | Bank |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Аня | ? | ? | ? | ? | ? | ? | ? | admin | admin |
-| Sergey Royz | admin (`zjor`) | ? | ? | ? | `sergey@` | ? | ? | ? | — |
-| Darya Frolova | edit (`scentblendfactory-alt`) | ? | admin (owner) | ? | ? | ? | ? | ? | — |
-| Mariya Abramyan | — | — | ? | ? | — | ? | ? | ? | — |
-| Arina Manina | edit (`arinamanina`) | ? | ? | ? | ? | ? | ? | ? | — |
-| Mariia Khvyts | — | ? | ? | ? | ? | ? | ? | ? | — |
-| Maria Zamkina | — | ? | ? | ? | ? | ? | ? | ? | — |
-| Edita | — | ? | ? | ? | ? | ? | ? | ? | — |
-| Anastasia Titarenko | — | ? | ? | ? | ? | ? | ? | ? | — |
-| Sofiya Polskikh | — | ? | ? | ? | ? | ? | ? | ? | — |
-| Danil Chsherbakov | — | ? | ? | ? | ? | ? | ? | ? | — |
-| Milana Popova | — | ? | ? | ? | ? | ? | ? | ? | — |
+| [Anna](anna.md) | ? | ? | ? | ? | ? | ? | ? | admin | admin |
+| [Sergey Royz](sergey-royz.md) | admin (`zjor`) | ? | ? | ? | `sergey@` | ? | ? | ? | — |
+| [Darya Frolova](darya-frolova.md) | edit (`scentblendfactory-alt`) | ? | admin (owner) | ? | ? | ? | ? | ? | — |
+| [Mariya Abramyan](mariya-abramyan.md) | — | — | ? | ? | — | ? | ? | ? | — |
+| [Arina Manina](arina-manina.md) | edit (`arinamanina`) | ? | ? | ? | ? | ? | ? | ? | — |
+| [Mariia Khvyts](mariia-khvyts.md) | — | ? | ? | ? | ? | ? | ? | ? | — |
+| [Maria Zamkina](maria-zamkina.md) | — | ? | ? | ? | ? | ? | ? | ? | — |
+| [Edita](edita.md) | — | ? | ? | ? | ? | ? | ? | ? | — |
+| [Anastasia Titarenko](anastasia-titarenko.md) | — | ? | ? | ? | ? | ? | ? | ? | — |
+| [Sofiya Polskikh](sofiya-polskikh.md) | — | ? | ? | ? | ? | ? | ? | ? | — |
+| [Danil Chsherbakov](danil-chsherbakov.md) | — | ? | ? | ? | ? | ? | ? | ? | — |
+| [Milana Popova](milana-popova.md) | — | ? | ? | ? | ? | ? | ? | ? | — |
 
 GitHub values come from the repo collaborator list (`gh api repos/zjor/scentblend/collaborators`, 2026-12-02).
 

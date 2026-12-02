@@ -6,6 +6,8 @@ Access to company systems: [access.md](access.md).
 
 ## Fields
 
+Each member has a page with these fields.
+
 | Field | Meaning |
 | --- | --- |
 | Name | Full name, as written in contracts |
@@ -18,17 +20,15 @@ Access to company systems: [access.md](access.md).
 
 ## Members
 
-| Name | Called | Role | Type | Status | Work email | Personal email | Phone | Telegram | Agreements |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | Аня | Owner (to confirm) | Core | Active | | | | | |
-| Sergey Royz | Сергей | Head of IT | Core | Active | sergey@scent-blend.com | zjor.se@gmail.com | +420 774 053 509 | | |
-| Darya Frolova | Dasha | Project manager | Core | Active | scentblend.factory@gmail.com | doreechka@gmail.com, doreechka@icloud.com | +420 737 691 915 | | [DPP 2026](https://drive.google.com/file/d/1GC2I_LAlpUmYbmBB4z3msEv47bcp8K-m/view) |
-| Mariya Abramyan | Mariya | Product manager | Core | Active | cooperation@scent-blend.com | mariiiabe8@gmail.com | +420 739 613 755 | | |
-| Arina Manina | Арина | Product manager | Core | Active | | maninaarina@gmail.com | | | |
-| Mariia Khvyts | | Marketing manager | Core | Active | | mariiakhvyts@gmail.com | | | |
-| Maria Zamkina | | Art director | Core | Active | | zamkinamaria@gmail.com | +420 774 210 585 | | |
-| Edita | | Obchodní zástupce (sales representative) | Core | Active | | deverouxedita@gmail.com | | | |
-| Anastasia Titarenko | | Event manager | Core | Active | | | +420 774 155 348 | @stasyatione | |
-| Sofiya Polskikh | | Brigádník | Brigádník | Active | | | | @skeletonniksun | |
-| Danil Chsherbakov | | Brigádník | Brigádník | Active | | | | @fenxis | |
-| Milana Popova | Milana | Brigádník | Brigádník | Active | | | | @pmiillana | [DPP](https://drive.google.com/file/d/1-kt951qzg439AWHIRw94V9RNSxo5Y6hQ/view) |
+- [Anna | Owner (to confirm)](anna.md)
+- [Sergey Royz | Head of IT](sergey-royz.md)
+- [Darya Frolova | Project manager](darya-frolova.md)
+- [Mariya Abramyan | Product manager](mariya-abramyan.md)
+- [Arina Manina | Product manager](arina-manina.md)
+- [Mariia Khvyts | Marketing manager](mariia-khvyts.md)
+- [Maria Zamkina | Art director](maria-zamkina.md)
+- [Edita | Obchodní zástupce (sales representative)](edita.md)
+- [Anastasia Titarenko | Event manager](anastasia-titarenko.md)
+- [Sofiya Polskikh | Brigádník](sofiya-polskikh.md)
+- [Danil Chsherbakov | Brigádník](danil-chsherbakov.md)
+- [Milana Popova | Brigádník](milana-popova.md)
