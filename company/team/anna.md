@@ -6,6 +6,7 @@
 - **Type:** Core
 - **Status:** Active
 - **Work email:**
+- **Shared mailbox:** cooperation@scentblend.cz
 - **Personal email:**
 - **Phone:**
 - **Telegram:**

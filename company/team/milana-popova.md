@@ -6,6 +6,7 @@
 - **Type:** Brigádník
 - **Status:** Active
 - **Work email:**
+- **Shared mailbox:**
 - **Personal email:**
 - **Phone:**
 - **Telegram:** @pmiillana
