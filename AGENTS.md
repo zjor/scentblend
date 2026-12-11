@@ -9,3 +9,11 @@ Business identity (legal entity, IČO, services, e-shop, public references) is i
 Before writing email drafts, read [systems/mail.md](systems/mail.md). It covers drafts, attachments and the required formatting (Verdana 10pt).
 
 Before searching Google Drive, read [systems/google-drive.md](systems/google-drive.md). It maps each folder to its purpose and folder ID.
+
+# Operator
+
+@operator.local.md
+
+The current operator is the person linked in `operator.local.md` (imported above).
+If you do not see its content, read `operator.local.md` yourself.
+If the file is missing, ask who is working, then create it from `operator.template.md`.

@@ -23,3 +23,6 @@ spikes/*/data/*
 spikes/*/reports/*
 !spikes/*/data/.gitkeep
 !spikes/*/reports/.gitkeep
+
+# Operator identity card (per machine)
+operator.local.md
