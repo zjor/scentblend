@@ -1,6 +1,24 @@
-# Mail (cooperation mailbox)
+# Mail
 
-Agents work with the cooperation mailbox through the `mail-cooperation` MCP server. It never sends mail: it creates drafts, and a human reviews and sends them from a mail client.
+Company mail runs in two domains: `scent-blend.com` and `scentblend.cz`. Personal mailboxes use `name@scent-blend.com`. Shared mailboxes are listed below.
+
+Agents work with mailboxes through the `mail-*` MCP servers in `.mcp.json`. These servers never send mail: they create drafts, and a human reviews and sends them from a mail client.
+
+## Shared mailboxes
+
+| Address | Purpose | MCP server |
+| --- | --- | --- |
+| `cooperation@scent-blend.com` | Communication with customers | `mail-cooperation` |
+| `production@scent-blend.com` | Communication with suppliers | `mail-production` |
+| `cooperation@scentblend.cz` | Public business email on the Czech website. Purpose to confirm | None |
+
+Who uses a shared mailbox is in the **Shared mailbox** field of their [team profile](../company/team/README.md). The operator's profile sets their default mailbox.
+
+`cooperation@scent-blend.com` and `cooperation@scentblend.cz` are two separate mailboxes, not aliases.
+
+Pick the mailbox by who the email is for: customers go through `cooperation@scent-blend.com`, suppliers through `production@scent-blend.com`.
+
+The personal mailbox `sergey@scent-blend.com` is available through `mail-personal`.
 
 ## What agents can do
 
@@ -11,6 +29,10 @@ Agents work with the cooperation mailbox through the `mail-cooperation` MCP serv
   ```sh
   curl -s -X POST -F "file=@$HOME/Downloads/<file>" "<upload_url>"
   ```
+
+## Language
+
+Reply in the language of the incoming email. Write new emails in Czech.
 
 ## Formatting
 

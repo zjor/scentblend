@@ -6,6 +6,7 @@
 - **Type:** Core
 - **Status:** Active
 - **Work email:**
+- **Shared mailbox:**
 - **Personal email:**
 - **Phone:** +420 774 155 348
 - **Telegram:** @stasyatione

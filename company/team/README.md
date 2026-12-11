@@ -27,6 +27,7 @@ Each member has a page with these fields.
 | Type | `Core` or `Brigádník` (part-time worker) |
 | Status | `Active` or `Former`; keep former members for history |
 | Work email, Personal email, Phone, Telegram | Contacts; leave empty when unknown |
+| Shared mailbox | The [shared mailbox](../../systems/mail.md#shared-mailboxes) the person writes from in their role, for example `production@scent-blend.com`. Empty when they use only their own address |
 | Agreements | Links to signed files in Drive (DPP = dohoda o provedení práce) |
 
 ## Documents

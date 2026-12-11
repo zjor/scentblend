@@ -2,13 +2,15 @@
 name: mail-triage
 description: Reviews a mailbox for the last N days (read and unread) and lists the messages that still need a reply. Does not write drafts.
 argument-hint: [mailbox] [days]
-allowed-tools: Bash, Read, mcp__mail-cooperation__list_folders, mcp__mail-cooperation__search_emails, mcp__mail-cooperation__read_email, mcp__mail-cooperation__get_thread, mcp__mail-personal__list_folders, mcp__mail-personal__search_emails, mcp__mail-personal__read_email, mcp__mail-personal__get_thread
+allowed-tools: Bash, Read, mcp__mail-cooperation__list_folders, mcp__mail-cooperation__search_emails, mcp__mail-cooperation__read_email, mcp__mail-cooperation__get_thread, mcp__mail-personal__list_folders, mcp__mail-personal__search_emails, mcp__mail-personal__read_email, mcp__mail-personal__get_thread, mcp__mail-production__list_folders, mcp__mail-production__search_emails, mcp__mail-production__read_email, mcp__mail-production__get_thread
 ---
 
 Find incoming mail that still needs a reply.
 
 Arguments: $ARGUMENTS
-- mailbox: (optional) Which mailbox to check: `cooperation` or `personal`. Default: `cooperation`. It maps to the MCP server `mail-<mailbox>`.
+- mailbox: (optional) Which mailbox to check: `cooperation`, `production` or `personal`. It maps to the MCP server `mail-<mailbox>`.
+  Default: the operator's mailbox. Read the **Shared mailbox** field in the operator's profile (imported through `operator.local.md`). Find that address in the shared mailbox table in `systems/mail.md` and use its MCP server.
+  If the field is empty, or the address has no MCP server, stop and ask the operator which mailbox to check. Do not guess. Otherwise, say which mailbox you chose and why.
 - days: (optional) How many days back to look. Default: 3.
 
 If only one argument is given and it is a number, treat it as `days`.

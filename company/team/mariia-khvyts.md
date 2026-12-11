@@ -6,6 +6,7 @@
 - **Type:** Core
 - **Status:** Active
 - **Work email:**
+- **Shared mailbox:**
 - **Personal email:** mariiakhvyts@gmail.com
 - **Phone:**
 - **Telegram:**
