@@ -18,6 +18,9 @@
     "pipedrive": {
       "type": "http",
       "url": "https://mcp.pipedrive.ai/mcp"
+    },
+    "telegram": {
+      "command": "./scripts/telegram-mcp.sh"
     }
   }
 }
