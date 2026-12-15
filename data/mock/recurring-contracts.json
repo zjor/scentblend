@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "kind": "mock",
+  "generated_on": "2026-12-11",
+  "source": "Pipedrive, read 2026-12-11. Frequency from Organization field 'Frekvence odběru'. Start date and amount from the customer's first deal, scent lines only (one-off devices excluded). Amounts without VAT.",
+  "contracts": [
+    {
+      "id": "pd-deal-8",
+      "customer": { "name": "MyTone s.r.o.", "pipedrive_org_id": 17 },
+      "pipedrive_deal_id": 8,
+      "frequency": "quarterly",
+      "start_date": "2026-10-12",
+      "amount": { "value": 3708.00, "currency": "CZK" },
+      "status": "active",
+      "end_date": null,
+      "note": "Inferred link: deal 8 'Propaganda massage' has no organization. It matches MyTone terms: 12 x 100 ml at fixed 309 CZK = 1200 ml."
+    },
+    {
+      "id": "pd-deal-10",
+      "customer": { "name": "Markstore s.r.o.", "pipedrive_org_id": 43 },
+      "pipedrive_deal_id": 10,
+      "frequency": "quarterly",
+      "start_date": "2026-10-13",
+      "amount": { "value": 1968.00, "currency": "CZK" },
+      "status": "active",
+      "end_date": null,
+      "note": "6 x 100 ml scent no. 064 at 328 CZK. Diffuser 3192 CZK excluded (one-off)."
+    },
+    {
+      "id": "pd-deal-11",
+      "customer": { "name": "West Wood fusion s.r.o.", "pipedrive_org_id": 45 },
+      "pipedrive_deal_id": 11,
+      "frequency": "quarterly",
+      "start_date": "2026-10-14",
+      "amount": { "value": 1625.00, "currency": "CZK" },
+      "status": "active",
+      "end_date": null,
+      "note": "5 x 100 ml scent no. 041 at 325 CZK."
+    },
+    {
+      "id": "pd-deal-16",
+      "customer": { "name": "ZIOS PROFI, spol. s r. o.", "pipedrive_org_id": 18 },
+      "pipedrive_deal_id": 16,
+      "frequency": "quarterly",
+      "start_date": "2026-10-14",
+      "amount": { "value": 8030.00, "currency": "CZK" },
+      "status": "active",
+      "end_date": null,
+      "note": "Deal is open, not won; start date is deal creation date. 2 l scent no. 050 + 1 l no. 017."
+    },
+    {
+      "id": "pd-deal-12",
+      "customer": { "name": "AtomFit s.r.o.", "pipedrive_org_id": 19 },
+      "pipedrive_deal_id": 12,
+      "frequency": "quarterly",
+      "start_date": "2026-10-14",
+      "amount": { "value": 2730.00, "currency": "CZK" },
+      "status": "active",
+      "end_date": null,
+      "note": "Deal is open, not won; start date is deal creation date. 1 l at 273 CZK/100 ml (price without contract)."
+    },
+    {
+      "id": "pd-deal-13",
+      "customer": { "name": "Ponteo s. r. o.", "pipedrive_org_id": 38 },
+      "pipedrive_deal_id": 13,
+      "frequency": "quarterly",
+      "start_date": "2026-10-14",
+      "amount": { "value": 488.62, "currency": "EUR" },
+      "status": "active",
+      "end_date": null,
+      "note": "Deal is open, not won; start date is deal creation date. Scent lines only: 3.3 l no. 017 + 1.1 l no. 041. Diffuser 122 EUR and Hair & Body Wash 76.90 EUR excluded. Deal volume differs from org field (2.7 l + 0.6 l)."
+    }
+  ]
+}
