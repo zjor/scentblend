@@ -243,7 +243,7 @@ def main() -> None:
 
     w("# Cooperation mailbox analysis — report\n")
     w(f"Generated {NOW.date()}. Data: {len(df)} threads, {df.n_msgs.sum()} messages, "
-      f"{df.first_utc.min()[:10]} to {df.last_utc.max()[:10]}.\n")
+      f"{df.first_utc.dropna().min()[:10]} to {df.last_utc.dropna().max()[:10]}.\n")
     w("Stage, service line and lost reasons come from keyword rules. Treat them as estimates.\n")
     w("## 1. Basics\n")
     w(f"- People who wrote to us: {len(contacts)} addresses; "
