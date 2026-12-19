@@ -288,6 +288,7 @@ The tables omit fields every object has: `id`, `add_time`, `update_time`, `visib
 | Cena nabízených produktů | `369a88f6605ceaa0a971fc4c1ba00bada418a04e` | text | Custom |
 | Cena vybrané vůně v závislosti na odebraném objemu | `bc80f1e79295eeefe02569202d2ef4309e86f535` | text | Custom |
 | Frekvence odběru | `9b6d60c664e321746e5e41709adce37027d5024a` | text | Custom |
+| Billing start date | `98e3e8af97b8e866e295ea90a6b359d7860a94fa` | date | Custom, added 2026-12-18. Date of the first invoice in the customer's current recurring cycle; with the order frequency it gives the invoice dates for the revenue forecast. Empty when the customer has no recurring billing. |
 
 #### Person
 

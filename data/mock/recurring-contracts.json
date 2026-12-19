@@ -1,74 +1,350 @@
 {
-  "schema_version": 1,
+  "schema_version": 3,
   "kind": "mock",
-  "generated_on": "2026-12-11",
-  "source": "Pipedrive, read 2026-12-11. Frequency from Organization field 'Frekvence odběru'. Start date and amount from the customer's first deal, scent lines only (one-off devices excluded). Amounts without VAT.",
+  "generated_on": "2026-12-18",
+  "source": "Pipedrive, read 2026-12-18; Pipedrive is the source of truth. Lists every organization with Payment pattern 'Recurring'. contract is true when the organization's pinned note describes a signed scenting contract. start_date is the date the contract was signed, from that note; null when there is no contract or Pipedrive has no signing date. frequency from Organization field 'Order frequency'; for customers without a fixed cycle it is the nearest rhythm. amount is Organization field 'Current annual revenue' divided by the periods per year, without VAT. status from Organization field 'Status'. Pipedrive has no contract deals yet, so pipedrive_deal_id is null. billing_start_date from Organization field 'Billing start date': for contracts, the first invoice of the current recurring cycle (Mařík: signing date); for customers without a contract, the won date of the first won deal; null when there is no won deal.",
   "contracts": [
     {
-      "id": "pd-deal-8",
-      "customer": { "name": "MyTone s.r.o.", "pipedrive_org_id": 17 },
-      "pipedrive_deal_id": 8,
+      "id": "pd-org-17",
+      "customer": {
+        "name": "MyTone s.r.o.",
+        "pipedrive_org_id": 17
+      },
+      "pipedrive_deal_id": null,
+      "contract": true,
       "frequency": "quarterly",
-      "start_date": "2026-10-12",
-      "amount": { "value": 3708.00, "currency": "CZK" },
+      "start_date": "2025-12-01",
+      "billing_start_date": "2026-07-31",
+      "amount": {
+        "value": 3708.0,
+        "currency": "CZK"
+      },
       "status": "active",
       "end_date": null,
-      "note": "Inferred link: deal 8 'Propaganda massage' has no organization. It matches MyTone terms: 12 x 100 ml at fixed 309 CZK = 1200 ml."
+      "note": "Propaganda massage. Signed 1 Dec 2025, 12 months, auto-renews. 12 x 100 ml scent 011 at 309 CZK."
     },
     {
-      "id": "pd-deal-10",
-      "customer": { "name": "Markstore s.r.o.", "pipedrive_org_id": 43 },
-      "pipedrive_deal_id": 10,
+      "id": "pd-org-6",
+      "customer": {
+        "name": "GetCashServis s.r.o.",
+        "pipedrive_org_id": 6
+      },
+      "pipedrive_deal_id": null,
+      "contract": true,
       "frequency": "quarterly",
-      "start_date": "2026-10-13",
-      "amount": { "value": 1968.00, "currency": "CZK" },
+      "start_date": "2026-02-03",
+      "billing_start_date": "2026-03-23",
+      "amount": {
+        "value": 9270.0,
+        "currency": "CZK"
+      },
       "status": "active",
       "end_date": null,
-      "note": "6 x 100 ml scent no. 064 at 328 CZK. Diffuser 3192 CZK excluded (one-off)."
+      "note": "Get Cash. Contract dated 3 Feb 2026, 12 months, auto-renews. 3 L per quarter at 309 CZK / 100 ml (Effete 1.5 L, 011 1 L, Luna 0.5 L)."
     },
     {
-      "id": "pd-deal-11",
-      "customer": { "name": "West Wood fusion s.r.o.", "pipedrive_org_id": 45 },
-      "pipedrive_deal_id": 11,
+      "id": "pd-org-18",
+      "customer": {
+        "name": "ZIOS PROFI, spol. s r. o.",
+        "pipedrive_org_id": 18
+      },
+      "pipedrive_deal_id": null,
+      "contract": true,
       "frequency": "quarterly",
-      "start_date": "2026-10-14",
-      "amount": { "value": 1625.00, "currency": "CZK" },
+      "start_date": "2026-07-02",
+      "billing_start_date": "2026-10-14",
+      "amount": {
+        "value": 8030.0,
+        "currency": "CZK"
+      },
       "status": "active",
       "end_date": null,
-      "note": "5 x 100 ml scent no. 041 at 325 CZK."
+      "note": "Contract dated 2 Jul 2026, 12 months, auto-renews. Scent 050, about 3-3.2 L per quarter."
     },
     {
-      "id": "pd-deal-16",
-      "customer": { "name": "ZIOS PROFI, spol. s r. o.", "pipedrive_org_id": 18 },
-      "pipedrive_deal_id": 16,
+      "id": "pd-org-31",
+      "customer": {
+        "name": "Mařík - kadeřnický velkoobchod s.r.o.",
+        "pipedrive_org_id": 31
+      },
+      "pipedrive_deal_id": null,
+      "contract": true,
       "frequency": "quarterly",
-      "start_date": "2026-10-14",
-      "amount": { "value": 8030.00, "currency": "CZK" },
+      "start_date": "2026-08-17",
+      "billing_start_date": "2026-08-17",
+      "amount": {
+        "value": 2580.0,
+        "currency": "CZK"
+      },
       "status": "active",
       "end_date": null,
-      "note": "Deal is open, not won; start date is deal creation date. 2 l scent no. 050 + 1 l no. 017."
+      "note": "Signed 17 Aug 2026, 12 months, auto-renews. Contract minimum 1 L per quarter at 258 CZK / 100 ml. They prepaid 4 L in 08/2026."
     },
     {
-      "id": "pd-deal-12",
-      "customer": { "name": "AtomFit s.r.o.", "pipedrive_org_id": 19 },
-      "pipedrive_deal_id": 12,
+      "id": "pd-org-20",
+      "customer": {
+        "name": "AURES Holdings a.s.",
+        "pipedrive_org_id": 20
+      },
+      "pipedrive_deal_id": null,
+      "contract": true,
       "frequency": "quarterly",
-      "start_date": "2026-10-14",
-      "amount": { "value": 2730.00, "currency": "CZK" },
+      "start_date": null,
+      "billing_start_date": "2026-05-25",
+      "amount": {
+        "value": 30870.0,
+        "currency": "CZK"
+      },
       "status": "active",
       "end_date": null,
-      "note": "Deal is open, not won; start date is deal creation date. 1 l at 273 CZK/100 ml (price without contract)."
+      "note": "AAA Auto. No signing date in Pipedrive; signed copy from their side is missing. Dodatek no. 1 is from Feb 2026, so the contract is older. Amount at the price from 1 Jan 2027: 14.7 L at 210 CZK / 100 ml."
     },
     {
-      "id": "pd-deal-13",
-      "customer": { "name": "Ponteo s. r. o.", "pipedrive_org_id": 38 },
-      "pipedrive_deal_id": 13,
+      "id": "pd-org-38",
+      "customer": {
+        "name": "Ponteo s. r. o.",
+        "pipedrive_org_id": 38
+      },
+      "pipedrive_deal_id": null,
+      "contract": true,
       "frequency": "quarterly",
-      "start_date": "2026-10-14",
-      "amount": { "value": 488.62, "currency": "EUR" },
+      "start_date": null,
+      "billing_start_date": "2026-10-09",
+      "amount": {
+        "value": 488.62,
+        "currency": "EUR"
+      },
       "status": "active",
       "end_date": null,
-      "note": "Deal is open, not won; start date is deal creation date. Scent lines only: 3.3 l no. 017 + 1.1 l no. 041. Diffuser 122 EUR and Hair & Body Wash 76.90 EUR excluded. Deal volume differs from org field (2.7 l + 0.6 l)."
+      "note": "No signing date in Pipedrive: latest version is an unsigned PDF of 10 Sep 2026, signed copy missing. Contract minimum 3.3 L 017 + 1.1 L 041 + 5 L Hair & Body Wash per quarter; reverse charge."
+    },
+    {
+      "id": "pd-org-43",
+      "customer": {
+        "name": "Markstore s.r.o.",
+        "pipedrive_org_id": 43
+      },
+      "pipedrive_deal_id": null,
+      "contract": true,
+      "frequency": "quarterly",
+      "start_date": null,
+      "billing_start_date": "2026-09-21",
+      "amount": {
+        "value": 1968.0,
+        "currency": "CZK"
+      },
+      "status": "active",
+      "end_date": null,
+      "note": "No signing date in Pipedrive; the note mentions an amendment (dodatek), so a contract exists. 6 x 100 ml scent 064 at 328 CZK. Scent changes from ~15 Apr 2027, new price needs a dodatek."
+    },
+    {
+      "id": "pd-org-36",
+      "customer": {
+        "name": "IMOBA, a.s.",
+        "pipedrive_org_id": 36
+      },
+      "pipedrive_deal_id": null,
+      "contract": false,
+      "frequency": "quarterly",
+      "start_date": null,
+      "billing_start_date": "2026-04-24",
+      "amount": {
+        "value": 38475.0,
+        "currency": "CZK"
+      },
+      "status": "active",
+      "end_date": null,
+      "note": "Čapí Hnízdo. No contract. Private label pillow mists 57 CZK each: 700 (04/2026), 1000 (07/2026), 1000 (11/2026); every 3-4 months. Annual 153 900 CZK."
+    },
+    {
+      "id": "pd-org-26",
+      "customer": {
+        "name": "ORACULUM Company s.r.o.",
+        "pipedrive_org_id": 26
+      },
+      "pipedrive_deal_id": null,
+      "contract": false,
+      "frequency": "semiannual",
+      "start_date": null,
+      "billing_start_date": "2024-12-02",
+      "amount": {
+        "value": 23773.75,
+        "currency": "CZK"
+      },
+      "status": "active",
+      "end_date": null,
+      "note": "No contract. 2-3 orders a year (Jan, May, Sep/Oct). Annual 47 547.50 CZK."
+    },
+    {
+      "id": "pd-org-23",
+      "customer": {
+        "name": "AURES Holdings a.s.",
+        "pipedrive_org_id": 23
+      },
+      "pipedrive_deal_id": null,
+      "contract": false,
+      "frequency": "quarterly",
+      "start_date": null,
+      "billing_start_date": "2026-03-24",
+      "amount": {
+        "value": 7650.0,
+        "currency": "CZK"
+      },
+      "status": "active",
+      "end_date": null,
+      "note": "Mototechna. No separate contract. Roughly quarterly, 3 L Nice Bergamot at 255 CZK / 100 ml. Annual 30 600 CZK."
+    },
+    {
+      "id": "pd-org-28",
+      "customer": {
+        "name": "Element-expo s.r.o.",
+        "pipedrive_org_id": 28
+      },
+      "pipedrive_deal_id": null,
+      "contract": false,
+      "frequency": "yearly",
+      "start_date": null,
+      "billing_start_date": "2024-12-09",
+      "amount": {
+        "value": 12452.0,
+        "currency": "CZK"
+      },
+      "status": "active",
+      "end_date": null,
+      "note": "No contract. Corporate Christmas gifts, ordered Sep-Nov."
+    },
+    {
+      "id": "pd-org-22",
+      "customer": {
+        "name": "Valerie Čigovanina",
+        "pipedrive_org_id": 22
+      },
+      "pipedrive_deal_id": null,
+      "contract": false,
+      "frequency": "quarterly",
+      "start_date": null,
+      "billing_start_date": "2026-05-06",
+      "amount": {
+        "value": 1545.0,
+        "currency": "CZK"
+      },
+      "status": "dormant",
+      "end_date": null,
+      "note": "Black House Tattoo. No contract. Planned 500 ml 017 per quarter at 309 CZK; only one order (05/2026)."
+    },
+    {
+      "id": "pd-org-19",
+      "customer": {
+        "name": "AtomFit s.r.o.",
+        "pipedrive_org_id": 19
+      },
+      "pipedrive_deal_id": null,
+      "contract": false,
+      "frequency": "quarterly",
+      "start_date": null,
+      "billing_start_date": "2026-07-12",
+      "amount": {
+        "value": 1365.0,
+        "currency": "CZK"
+      },
+      "status": "active",
+      "end_date": null,
+      "note": "No contract yet; to be signed once real use is known. On demand, 273 CZK / 100 ml. Annual 5 460 CZK."
+    },
+    {
+      "id": "pd-org-45",
+      "customer": {
+        "name": "West Wood fusion s.r.o.",
+        "pipedrive_org_id": 45
+      },
+      "pipedrive_deal_id": null,
+      "contract": false,
+      "frequency": "quarterly",
+      "start_date": null,
+      "billing_start_date": "2026-07-23",
+      "amount": {
+        "value": 1218.75,
+        "currency": "CZK"
+      },
+      "status": "active",
+      "end_date": null,
+      "note": "West Wood Barbershop. No contract; declined 1-year contract 9/2026. About 500 ml every 3-4 months at 325 CZK. Annual 4 875 CZK."
+    },
+    {
+      "id": "pd-org-46",
+      "customer": {
+        "name": "MIXOLOGIST s.r.o.",
+        "pipedrive_org_id": 46
+      },
+      "pipedrive_deal_id": null,
+      "contract": false,
+      "frequency": "quarterly",
+      "start_date": null,
+      "billing_start_date": "2026-08-05",
+      "amount": {
+        "value": 1192.5,
+        "currency": "CZK"
+      },
+      "status": "active",
+      "end_date": null,
+      "note": "No contract. On demand; goal quarterly 600 ml 029. Annual 4 770 CZK."
+    },
+    {
+      "id": "pd-org-270",
+      "customer": {
+        "name": "Myata lounge s.r.o.",
+        "pipedrive_org_id": 270
+      },
+      "pipedrive_deal_id": null,
+      "contract": false,
+      "frequency": "quarterly",
+      "start_date": null,
+      "billing_start_date": null,
+      "amount": {
+        "value": 254.0,
+        "currency": "CZK"
+      },
+      "status": "active",
+      "end_date": null,
+      "note": "Máta. No contract. Trial order 12/2026; goal quarterly delivery on contract. Annual 1 016 CZK."
+    },
+    {
+      "id": "pd-org-42",
+      "customer": {
+        "name": "MVZ Dr. Dr. Dorow GmbH",
+        "pipedrive_org_id": 42
+      },
+      "pipedrive_deal_id": null,
+      "contract": false,
+      "frequency": "monthly",
+      "start_date": null,
+      "billing_start_date": null,
+      "amount": {
+        "value": 81.2,
+        "currency": "EUR"
+      },
+      "status": "active",
+      "end_date": null,
+      "note": "No contract. About monthly orders 09-12/2026, no refill cycle yet. Annual 974.40 EUR."
+    },
+    {
+      "id": "pd-org-269",
+      "customer": {
+        "name": "blaqque consulting j. s. a.",
+        "pipedrive_org_id": 269
+      },
+      "pipedrive_deal_id": null,
+      "contract": false,
+      "frequency": "semiannual",
+      "start_date": null,
+      "billing_start_date": "2026-10-20",
+      "amount": {
+        "value": 217.62,
+        "currency": "EUR"
+      },
+      "status": "active",
+      "end_date": null,
+      "note": "No contract, list prices. Buys for half a year; next ~05/2027. Annual 435.24 EUR."
     }
   ]
 }
