@@ -9,14 +9,14 @@ Find incoming mail that still needs a reply.
 
 Arguments: $ARGUMENTS
 - mailbox: (optional) Which mailbox to check: `cooperation`, `production` or `personal`. It maps to the MCP server `mail-<mailbox>`.
-  Default: the operator's mailbox. Read the **Shared mailbox** field in the operator's profile (imported through `operator.local.md`). Find that address in the shared mailbox table in `systems/mail.md` and use its MCP server.
+  Default: the operator's mailbox. Read the **Shared mailbox** field in the operator's profile (imported through `operator.local.md`). Find that address in the shared mailbox table in `systems/mail/README.md` and use its MCP server.
   If the field is empty, or the address has no MCP server, stop and ask the operator which mailbox to check. Do not guess. Otherwise, say which mailbox you chose and why.
 - days: (optional) How many days back to look. Default: 3.
 
 If only one argument is given and it is a number, treat it as `days`.
 If the mailbox name is unknown, report the allowed values and stop.
 
-See [systems/mail.md](../../systems/mail.md).
+See [systems/mail/README.md](../../systems/mail/README.md).
 
 Steps:
 1. Get today's date with `date +%Y-%m-%d`. Compute `since` = today minus `days`.

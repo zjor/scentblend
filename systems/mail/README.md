@@ -2,6 +2,8 @@
 
 Company mail runs in two domains: `scent-blend.com` and `scentblend.cz`. Personal mailboxes use `name@scent-blend.com`. Shared mailboxes are listed below.
 
+The move from Active24 to Google Workspace is in progress: see the [mailbox migration SOP](migration.md).
+
 Agents work with mailboxes through the `mail-*` MCP servers in `.mcp.json`. These servers never send mail: they create drafts, and a human reviews and sends them from a mail client.
 
 ## Shared mailboxes
@@ -12,7 +14,7 @@ Agents work with mailboxes through the `mail-*` MCP servers in `.mcp.json`. Thes
 | `production@scent-blend.com` | Communication with suppliers | `mail-production` |
 | `cooperation@scentblend.cz` | Public business email on the Czech website. Purpose to confirm | None |
 
-Who uses a shared mailbox is in the **Shared mailbox** field of their [team profile](../company/team/README.md). The operator's profile sets their default mailbox.
+Who uses a shared mailbox is in the **Shared mailbox** field of their [team profile](../../company/team/README.md). The operator's profile sets their default mailbox.
 
 `cooperation@scent-blend.com` and `cooperation@scentblend.cz` are two separate mailboxes, not aliases.
 

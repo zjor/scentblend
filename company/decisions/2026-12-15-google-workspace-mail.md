@@ -7,7 +7,7 @@
 
 ## Контекст
 
-Почта работает на Active24, домены `scent-blend.com` и `scentblend.cz` ([systems/mail.md](../../systems/mail.md)). Команда хочет работать в Gmail и сохранить адреса в бизнес-домене. Старую почту нужно сохранить.
+Почта работает на Active24, домены `scent-blend.com` и `scentblend.cz` ([systems/mail/README.md](../../systems/mail/README.md)). Команда хочет работать в Gmail и сохранить адреса в бизнес-домене. Старую почту нужно сохранить.
 
 Пользователи: anna, darya, arina, sergey. Общие ящики: `cooperation@scent-blend.com`, `production@scent-blend.com`, `cooperation@scentblend.cz`.
 
@@ -73,7 +73,7 @@ Google Data Migration Service (new) переносит почту с IMAP-сер
 ## Последствия
 
 - Все работают в Gmail. Почта и Google Drive в одном аккаунте.
-- MCP-серверы `mail-*` нужно переподключить, `systems/mail.md` — обновить.
+- MCP-серверы `mail-*` нужно переподключить, `systems/mail/README.md` — обновить.
 - Active24 какое-то время работает только для чтения, потом его отключаем.
 - Письма больше 25 MB служба миграции пропускает. Их переносим скриптом: оригинал и вложения — в общий диск Google Drive, в Gmail — копия без вложений со ссылкой на Drive (TM-33).
 

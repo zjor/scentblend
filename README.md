@@ -19,6 +19,7 @@ Start with the [company identity](company/identity.md).
 
 - [CRM access and data model](systems/crm.md)
 - [Find a file in Google Drive](systems/google-drive.md)
+- [Migrate a mailbox to Google Workspace](systems/mail/migration.md)
 - [Process bank exports and rebuild reports](finance/README.md#processing-new-exports)
 - [Check stock on hand](data/inventory/README.md#stock-on-hand)
 - [Read meeting notes](company/meetings/)
