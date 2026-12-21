@@ -27,12 +27,15 @@ imapsync only copies. It never changes or deletes mail on Active24. You can run 
 
 In the commands, `<name>` is the part before `@`, for example `darya`.
 
-1. **Active24 password.** Get it, or reset it in the Active24 panel. Save it without a newline:
+1. **Active24 password.** Get it, or reset it in the Active24 panel. Save it with `read`: it takes any character (`'`, `$`, spaces), adds no newline and keeps the password out of the shell history:
 
    ```sh
    mkdir -p ~/.config/imapsync && chmod 700 ~/.config/imapsync
-   printf '%s' '<Active24 password>' > ~/.config/imapsync/<name>.src
+   read -rs "P?Active24 password: " && printf '%s' "$P" > ~/.config/imapsync/<name>.src; unset P; echo
+   wc -c < ~/.config/imapsync/<name>.src   # must equal the number of characters
    ```
+
+   Paste the password from the password manager; do not type it. On a British keyboard layout Shift+3 gives `£`, not `#`. If the byte count is higher than the number of characters, the file has a non-ASCII character.
 
 2. **Gmail app password.** An admin cannot create it for another user.
    1. Log in as `<name>@scent-blend.com` in a private browser window.
@@ -41,9 +44,11 @@ In the commands, `<name>` is the part before `@`, for example `darya`.
    4. Save it without the spaces Google shows:
 
       ```sh
-      printf '%s' '<16 letters>' > ~/.config/imapsync/<name>.dst
+      read -rs "P?Gmail app password: " && printf '%s' "${P// /}" > ~/.config/imapsync/<name>.dst; unset P; echo
       chmod 600 ~/.config/imapsync/<name>.*
       ```
+
+   Google revokes all app passwords of a user when their account password changes (for example at first login). If imapsync worked before and now Gmail says `Invalid credentials`, create a new app password.
 
 3. **Size check.** Logs in on both sides and counts messages; copies nothing:
 
@@ -94,14 +99,31 @@ Measured on 2026-12-20:
 | --- | --- | --- | --- |
 | `sergey@` | 17 | 0.3 MB | 22 s |
 | `darya@` | 13 | 0.2 MB | under 1 min |
+| `arina@` | 8 | 0.1 MB | under 1 min |
 | `cooperation@` | 5,654 | 16.7 GB | 2 h 38 min, 40 `OVERQUOTA` errors, all retried |
 
 ## Exceptions
 
 - **Message over 34 MB.** imapsync skips it. Download the `.eml`, save it and its attachments to the shared drive folder `Mail archive/<mailbox>/<date>-<subject>/`, and upload a copy without attachments, with a link to the folder, to Gmail. See TM-33, step 7. None found so far: the largest in `cooperation@` is 30.6 MB.
-- **Login fails on Active24 (`AUTHENTICATIONFAILED`).** Check the host (`imap.m1.websupport.cz`) and the password file (no newline: use `printf`, not `echo`). Do not retry more than 2–3 times: the account can get locked.
-- **Login fails on Gmail.** Check that 2-Step Verification is on and the app password has no spaces.
+- **Login fails on Active24 (`AUTHENTICATIONFAILED`).** Check the host (`imap.m1.websupport.cz`) and the password file: no newline, no non-ASCII character (see step 1). Check the file before each new attempt; do not retry more than 2–3 times, the account can get locked.
+- **Login fails on Gmail (`Invalid credentials`).** Check that 2-Step Verification is on and the app password has no spaces. If it worked before, the user's password was changed and the app password was revoked: create a new one.
+
+## MX switch
+
+Done for `scent-blend.com` on 2026-12-20. DNS is in our Cloudflare account; changes go through the API with the token in `~/.config/cloudflare/scentblend.env` (Zone DNS Edit, `scent-blend.com` only).
+
+Before the switch, every address that receives mail must exist in Workspace as a user or an alias. Mail to a missing address bounces. Mailboxes can be migrated after the switch, as long as the Workspace user exists and the Active24 mailbox is not deleted.
+
+1. Back up the zone: `GET /zones/<zone>/dns_records`, save the JSON.
+2. Add `MX 1 smtp.google.com`. Then delete the Active24 MX records (`mx10`/`mx20.active24.cz`). In this order there is no moment without MX.
+3. SPF: add `include:_spf.google.com`. Keep `include:_spf.websupport.cz` while any mailbox still sends from Active24. Keep exactly one `v=spf1` record.
+4. Do not touch `send.scent-blend.com` (Resend) or the Active24 host records (`imap`, `smtp`, …): imapsync still needs them.
+5. Admin console → Apps → Google Workspace → Gmail → **Activate Gmail**.
+6. DKIM: Admin console → Apps → Gmail → Authenticate email → Generate new record. Add it as TXT `google._domainkey`, then click **Start authentication**. Until then DMARC passes through SPF.
+7. Check with `dig MX scent-blend.com @8.8.8.8` and by sending a test email to an outside address ("Show original": SPF and DKIM `PASS`).
 
 ## After the MX switch
 
 Run step 4 once more for every mailbox. It copies mail that arrived on Active24 while DNS was changing. Repeat after a day. Then Active24 stays read-only until it is cancelled (TM-33, step 10).
+
+Remove `include:_spf.websupport.cz` from SPF when no mailbox sends from Active24 anymore.
