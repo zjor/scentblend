@@ -6,7 +6,7 @@
 
 | Дата | Решение | Статус | Кто утвердил | YouTrack |
 | --- | --- | --- | --- | --- |
-| 2026-12-15 | [Корпоративная почта в Google Workspace](2026-12-15-google-workspace-mail.md) | proposed | — | [TM-31](https://scentblend.youtrack.cloud/issue/TM-31) |
+| 2026-12-15 | [Корпоративная почта в Google Workspace](2026-12-15-google-workspace-mail.md) | accepted | Анна | [TM-31](https://scentblend.youtrack.cloud/issue/TM-31) |
 | 2026-11-16 | Трекер задач — YouTrack, проект `TM`. Заменяет решение от 2026-11-14 о проекте `SB_CUST` | accepted | Сергей | |
 | 2026-11-03 | Модель данных CRM: [systems/crm.md](../../systems/crm.md) | accepted | Сергей | [TM-2](https://scentblend.youtrack.cloud/issue/TM-2) |
 | 2026-11-03 | «Все клиенты» — все: действующие, бывшие, потенциальные и покупатели интернет-магазина | accepted | Сергей | |

@@ -1,8 +1,8 @@
 # Корпоративная почта в Google Workspace
 
-- **Статус:** proposed
+- **Статус:** accepted (2026-12-21)
 - **Дата:** 2026-12-15
-- **Кто утвердил:**
+- **Кто утвердил:** Анна (цены согласованы)
 - **YouTrack:** [TM-31](https://scentblend.youtrack.cloud/issue/TM-31), spike [TM-32](https://scentblend.youtrack.cloud/issue/TM-32), миграция [TM-33](https://scentblend.youtrack.cloud/issue/TM-33)
 
 ## Контекст
@@ -69,6 +69,8 @@ Google Data Migration Service (new) переносит почту с IMAP-сер
 Итого 6 лицензий: ~€40.80 в месяц, ~€490 в год без НДС на годовом контракте. Для сравнения: Active24 в 2026 году — €16,15 в месяц (домены, хостинг и почта вместе).
 
 Решение принимаем после spike TM-32.
+
+Итог (2026-12-21): spike TM-32 прошёл, миграция TM-33 сделана. Служба миграции Google не работает с Active24 (Active24 блокирует вход с IP-адресов Google), поэтому почту перенесли через imapsync: [systems/mail/migration.md](../../systems/mail/migration.md). Ящик `anna@` не нужен. `cooperation@scentblend.cz` пока остаётся на Active24.
 
 ## Последствия
 
