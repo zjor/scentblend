@@ -4,7 +4,7 @@ Company mail runs in two domains: `scent-blend.com` and `scentblend.cz`. Persona
 
 The move from Active24 to Google Workspace is in progress: see the [mailbox migration SOP](migration.md).
 
-Agents work with mailboxes through the `mail-*` MCP servers in `.mcp.json`. These servers never send mail: they create drafts, and a human reviews and sends them from a mail client.
+Agents work with mailboxes through the `mail-*` MCP servers in `.mcp.json`. These servers never send mail: they create drafts, and a human reviews and sends them from a mail client. To connect a mailbox, follow the [MCP setup SOP](mcp-setup.md).
 
 ## Shared mailboxes
 
